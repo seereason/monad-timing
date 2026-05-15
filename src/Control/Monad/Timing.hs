@@ -21,11 +21,13 @@ module Control.Monad.Timing
 
 import Control.Applicative         (Alternative (..), liftA2)
 import Control.Arrow               (first, second)
+import Control.Monad               (MonadPlus (..))
 import Control.Monad.Base          (MonadBase (..))
 import Control.Monad.Catch         (MonadCatch (..), MonadMask (..),
                                     MonadThrow (..))
 import Control.Monad.Cont
 import Control.Monad.Except        (MonadError (..), ExceptT(..))
+import Control.Monad.Fix           (MonadFix(..))
 import Control.Monad.Identity      (IdentityT(..))
 import Control.Monad.IO.Class      (MonadIO (..))
 import Control.Monad.Reader        (ReaderT(..))
